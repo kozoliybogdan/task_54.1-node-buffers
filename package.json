@@ -1,0 +1,20 @@
+{
+  "name": "task_54.1",
+  "version": "1.0.0",
+  "description": "Homework 54.1: Base64 and Hex encoding/decoding using Node.js Buffer",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "buffer",
+    "base64",
+    "hex",
+    "encoding",
+    "decoding"
+  ],
+  "author": "",
+  "license": "ISC"
+}
